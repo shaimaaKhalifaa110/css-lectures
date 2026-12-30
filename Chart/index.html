@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chart</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <header class="balance-card">
+            <div>
+                <p class="balance-label">My balance</p>
+                <h1 class="balance-amount">$921.48</h1>
+            </div>
+            <div class="logo" aria-hidden="true">
+                <span class="circle circle-outline"></span>
+                <span class="circle circle-dark"></span>
+            </div>
+        </header>
+
+
+        <main class="spending-card">
+            <h2 class="card-title">Spending – Last 7 days</h2>
+
+            <div class="chart">
+                <div class="bar-group">
+                    <div class="bar" style="height: 36px;"></div>
+                    <span class="day">mon</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 70px;"></div>
+                    <span class="day">tue</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar active" style="height: 105px;"></div>
+                    <span class="day">wed</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 62px;"></div>
+                    <span class="day">thu</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 46px;"></div>
+                    <span class="day">fri</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 86px;"></div>
+                    <span class="day">sat</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 50px;"></div>
+                    <span class="day">sun</span>
+                </div>
+            </div>
+
+            <hr class="divider" />
+
+            <div class="summary">
+                <div>
+                    <p class="summary-label">Total this month</p>
+                    <p class="summary-amount">$478.33</p>
+                </div>
+                <div class="summary-change">
+                    <p class="percent">+2.4%</p>
+                    <p class="summary-label">from last month</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
